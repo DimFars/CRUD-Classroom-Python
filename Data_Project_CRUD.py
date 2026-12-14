@@ -22,6 +22,7 @@ def main():
     while True:
         print("\n=================")
         print("       MENU       ")
+
         
         print("1 - Manage Students")
         print("2 - Manage Teachers")
